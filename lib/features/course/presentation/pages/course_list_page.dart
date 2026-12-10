@@ -26,6 +26,10 @@ class CourseListPage extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final courses = ref.watch(courseListProvider);
+    final textScale = MediaQuery.textScalerOf(context)
+        .scale(1)
+        .clamp(1.0, 1.4)
+        .toDouble();
 
     return Scaffold(
       appBar: AppBar(
@@ -49,9 +53,9 @@ class CourseListPage extends ConsumerWidget {
             child: GridView.builder(
               physics: const AlwaysScrollableScrollPhysics(),
               padding: const EdgeInsets.all(AppSpacing.md),
-              gridDelegate: const SliverGridDelegateWithMaxCrossAxisExtent(
+              gridDelegate: SliverGridDelegateWithMaxCrossAxisExtent(
                 maxCrossAxisExtent: 560,
-                mainAxisExtent: 112,
+                mainAxisExtent: 128 * textScale,
                 mainAxisSpacing: AppSpacing.md,
                 crossAxisSpacing: AppSpacing.md,
               ),
