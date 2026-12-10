@@ -19,13 +19,13 @@ class ErrorView extends StatelessWidget {
     final scheme = Theme.of(context).colorScheme;
 
     return Center(
-      child: Padding(
-        padding: const EdgeInsets.all(AppSpacing.lg),
+      child: SingleChildScrollView(
+        padding: const EdgeInsets.all(AppSpacing.md),
         child: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
-            Icon(icon, size: 48, color: scheme.error),
-            const SizedBox(height: AppSpacing.md),
+            Icon(icon, size: 40, color: scheme.error),
+            const SizedBox(height: AppSpacing.sm),
             Text(message, textAlign: TextAlign.center),
             if (onRetry != null) ...[
               const SizedBox(height: AppSpacing.md),

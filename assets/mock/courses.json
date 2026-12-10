@@ -4,25 +4,25 @@
       "id": "c1",
       "title": "Dasar Pemrograman Dart",
       "description": "Pelajari fondasi bahasa Dart: variabel, fungsi, alur kontrol, dan konsep dasar OOP sebagai bekal membangun aplikasi Flutter.",
-      "thumbnailUrl": "https://picsum.photos/seed/dart-dasar/640/360",
+      "thumbnailUrl": "https://image.web.id/images/dart.jpg",
       "instructor": "Rina Wijaya",
       "lessonCount": 3,
       "lessons": [
-        { "id": "c1-l1", "order": 1, "title": "Pengenalan Dart dan Variabel", "durationSeconds": 596, "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4" },
-        { "id": "c1-l2", "order": 2, "title": "Fungsi dan Alur Kontrol", "durationSeconds": 15, "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4" },
-        { "id": "c1-l3", "order": 3, "title": "Dasar OOP: Class dan Object", "durationSeconds": 15, "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4" }
+        { "id": "c1-l1", "order": 1, "title": "Pengenalan Dart dan Variabel", "durationSeconds": 596, "videoUrl": "https://samplelib.com/mp4/sample-10s-360p.mp4" },
+        { "id": "c1-l2", "order": 2, "title": "Fungsi dan Alur Kontrol", "durationSeconds": 15, "videoUrl": "https://test-videos.co.uk/vids/bigbuckbunny/mp4/av1/360/Big_Buck_Bunny_360_10s_1MB.mp4" },
+        { "id": "c1-l3", "order": 3, "title": "Dasar OOP: Class dan Object", "durationSeconds": 15, "videoUrl": "http://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4" }
       ]
     },
     {
       "id": "c2",
       "title": "Flutter untuk Pemula",
       "description": "Kenali widget, layout, dan navigasi untuk membangun antarmuka aplikasi mobile pertama Anda.",
-      "thumbnailUrl": "https://picsum.photos/seed/flutter-pemula/640/360",
+      "thumbnailUrl": "https://www.petanikode.com/img/cover/flutter.png",
       "instructor": "Budi Santoso",
       "lessonCount": 3,
       "lessons": [
-        { "id": "c2-l1", "order": 1, "title": "Mengenal Widget dan Layout", "durationSeconds": 653, "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4" },
-        { "id": "c2-l2", "order": 2, "title": "Stateless dan Stateful Widget", "durationSeconds": 60, "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4" },
+        { "id": "c2-l1", "order": 1, "title": "Mengenal Widget dan Layout", "durationSeconds": 653, "videoUrl": "https://samplelib.com/mp4/sample-10s-360p.mp4" },
+        { "id": "c2-l2", "order": 2, "title": "Stateless dan Stateful Widget", "durationSeconds": 60, "videoUrl": "https://test-videos.co.uk/vids/bigbuckbunny/mp4/av1/360/Big_Buck_Bunny_360_10s_1MB.mp4" },
         { "id": "c2-l3", "order": 3, "title": "Navigasi Antar Halaman", "durationSeconds": 15, "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4" }
       ]
     },
@@ -30,26 +30,26 @@
       "id": "c3",
       "title": "State Management dengan Riverpod",
       "description": "Kelola state aplikasi Flutter secara terstruktur menggunakan Riverpod, termasuk penanganan loading dan error.",
-      "thumbnailUrl": "https://picsum.photos/seed/riverpod-state/640/360",
+      "thumbnailUrl": "https://miro.medium.com/1*Dq82NcbnZFgELf0USXphrw.jpeg",
       "instructor": "Dewi Lestari",
       "lessonCount": 3,
       "lessons": [
-        { "id": "c3-l1", "order": 1, "title": "Konsep Provider dan Ref", "durationSeconds": 888, "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4" },
-        { "id": "c3-l2", "order": 2, "title": "AsyncNotifier dan AsyncValue", "durationSeconds": 15, "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4" },
-        { "id": "c3-l3", "order": 3, "title": "Menangani Loading dan Error", "durationSeconds": 15, "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4" }
+        { "id": "c3-l1", "order": 1, "title": "Konsep Provider dan Ref", "durationSeconds": 888, "videoUrl": "https://samplelib.com/mp4/sample-10s-360p.mp4" },
+        { "id": "c3-l2", "order": 2, "title": "AsyncNotifier dan AsyncValue", "durationSeconds": 15, "videoUrl": "https://test-videos.co.uk/vids/bigbuckbunny/mp4/av1/360/Big_Buck_Bunny_360_10s_1MB.mp4" },
+        { "id": "c3-l3", "order": 3, "title": "Menangani Loading dan Error", "durationSeconds": 15, "videoUrl": "https://test-videos.co.uk/vids/bigbuckbunny/mp4/av1/360/Big_Buck_Bunny_360_10s_1MB.mp4" }
       ]
     },
     {
       "id": "c4",
       "title": "Konsumsi REST API di Flutter",
       "description": "Ambil dan olah data dari REST API dengan Dio, serta susun lapisan data memakai repository pattern.",
-      "thumbnailUrl": "https://picsum.photos/seed/rest-api/640/360",
+      "thumbnailUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcJYNPgbKS7YHkASk7-TP_8OlMYBa_dpMwfi6CFt5YjQUzGXx3kk6tsVc&s=10",
       "instructor": "Andi Pratama",
       "lessonCount": 3,
       "lessons": [
-        { "id": "c4-l1", "order": 1, "title": "Dasar HTTP dan JSON", "durationSeconds": 734, "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4" },
-        { "id": "c4-l2", "order": 2, "title": "Networking dengan Dio", "durationSeconds": 60, "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4" },
-        { "id": "c4-l3", "order": 3, "title": "Arsitektur Repository Pattern", "durationSeconds": 596, "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4" }
+        { "id": "c4-l1", "order": 1, "title": "Dasar HTTP dan JSON", "durationSeconds": 734, "videoUrl": "https://samplelib.com/mp4/sample-10s-360p.mp4" },
+        { "id": "c4-l2", "order": 2, "title": "Networking dengan Dio", "durationSeconds": 60, "videoUrl": "https://samplelib.com/mp4/sample-10s-360p.mp4" },
+        { "id": "c4-l3", "order": 3, "title": "Arsitektur Repository Pattern", "durationSeconds": 596, "videoUrl": "https://samplelib.com/mp4/sample-10s-360p.mp4" }
       ]
     }
   ]
