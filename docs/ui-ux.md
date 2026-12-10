@@ -134,11 +134,11 @@ Tambahkan tangkapan layar aplikasi yang berjalan ke folder `docs/screenshots/` l
 
 | Layar | Berkas |
 |---|---|
-| Daftar course | `docs/screenshots/course-list.png` |
-| Detail course | `docs/screenshots/course-detail.png` |
-| Player | `docs/screenshots/lesson-player.png` |
-| State error | `docs/screenshots/error-state.png` |
-| State kosong | `docs/screenshots/empty-state.png` |
+| Daftar course | `docs/screenshots/course-list.jpeg` |
+| Detail course | `docs/screenshots/course-detail.jpeg` |
+| Player | `docs/screenshots/lesson-player.jpeg` |
+| State error | `docs/screenshots/error-state.jpeg` |
+| State kosong | `docs/screenshots/empty-state.jpeg` |
 
 ## 8. Aksesibilitas
 

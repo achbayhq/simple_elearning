@@ -1,7 +1,6 @@
 # Simple E-Learning (Flutter)
 
 Aplikasi E-Learning sederhana untuk **Student**: melihat daftar course, membuka detail course, memilih lesson, dan menonton video lesson.
-Dibuat sebagai *technical assessment* Flutter Developer (Track B).
 
 ## Fitur
 
@@ -53,7 +52,7 @@ flutter config --jdk-dir "<path-ke-jdk-21>"
 ## Instalasi
 
 ```bash
-git clone <url-repository>
+git clone <https://github.com/achbayhq/simple_elearning.git>
 cd simple_elearning
 flutter pub get
 ```
@@ -124,19 +123,3 @@ test/                          # unit, provider, dan widget test
 | [docs/flow-diagrams.md](docs/flow-diagrams.md) | Flowchart dan sequence diagram (course/lesson dan pemutaran video) |
 | [docs/ui-ux.md](docs/ui-ux.md) | Keputusan visual, komponen, perilaku responsif, wireframe |
 | [docs/assumptions-limitations.md](docs/assumptions-limitations.md) | Asumsi, keterbatasan, dan bagian yang belum selesai |
-
-## Pemenuhan Kriteria Assessment
-
-| Kriteria (Track B) | Implementasi |
-|---|---|
-| Course list | `CourseListPage`, `CourseCard` |
-| Course detail | `CourseDetailPage`, `LessonTile` |
-| Lesson selection | Tap lesson di detail, atau di daftar pada halaman player |
-| Video streaming/view | `video_player` memutar langsung dari URL |
-| Player control | `chewie` (play, pause, seek, fullscreen) |
-| Navigation | `go_router` dengan rute bersarang |
-| Loading, empty, error, koneksi gagal | `AsyncValueView`, `LoadingView`, `EmptyView`, `ErrorView`, hierarki `Failure` |
-| Controller dikelola benar | `videoControllerProvider` (`autoDispose`), pause saat app ke background |
-| State management | Riverpod |
-| Arsitektur | Feature-first clean architecture (domain, data, presentation) |
-| Mock API terdokumentasi | [docs/data-model.md](docs/data-model.md) |
